@@ -1,8 +1,8 @@
 {
   "scripts": {
     "ad4_naar_pub_prod": {
-      "last_run": "2026-12-03 20:30",
-      "status": "running"
+      "last_run": "2026-12-03 21:27",
+      "status": "success"
     },
     "act_ad4_prod": {
       "last_run": "2026-12-02 22:24",
