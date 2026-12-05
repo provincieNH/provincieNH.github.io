@@ -21,8 +21,8 @@
       "status": "success"
     },
     "act_ad5_prod": {
-      "last_run": "2026-11-28 11:30",
-      "status": "success"
+      "last_run": "2026-12-05 11:32",
+      "status": "running"
     },
     "copy_gpbu": {
       "last_run": "2026-12-04 22:02",
